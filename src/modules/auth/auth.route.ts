@@ -1,0 +1,9 @@
+import { Router } from "express";
+import { AuthController } from "./auth.controller";
+
+const router = Router();
+const authController = new AuthController();
+
+router.post("/signup", authController.signup);
+
+export default router;
